@@ -4,3 +4,10 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      FTLCONF_webserver_port: "80"
+      FTLCONF_dns_listeningMode: all
+    ports:
+      - "10018:80"
+    volumes:
+      - ./etc-pihole:/etc/pihole
+      - ./etc-dnsmasq.d:/etc/dnsmasq.d
