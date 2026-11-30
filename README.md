@@ -1,6 +1,5 @@
 # Pi-hole for TerraMaster TOS
 
-
 ## 应用信息
 
 - 上游项目：https://pi-hole.net/
@@ -15,10 +14,6 @@ docker run -d --name pi-hole --restart unless-stopped -e TZ=Asia/Shanghai pihole
 ```
 
 TOS 入口为宿主 `10018` → 容器 `80`；配置和过滤数据库持久化到 `./etc-pihole`，兼容 dnsmasq 配置的 `./etc-dnsmasq.d`。本准备包不占用宿主 53 端口，避免与 NAS DNS 服务冲突；仓库不包含密码、令牌或私钥。
-
-## 状态
-
-- x86_64 运行预检：已通过（管理页面可访问）。
 
 ## 应用简介
 
