@@ -8,6 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "Network-wide DNS ad and tracker blocking service with a web administration interface, filtering lists, and query logs.",
-  "submission_status": "not_submitted"
+  "description": "Network-wide DNS ad and tracker blocking service with a web administration interface, filtering lists, and query logs."
 }
