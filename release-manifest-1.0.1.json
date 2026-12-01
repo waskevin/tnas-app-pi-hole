@@ -1,0 +1,13 @@
+{
+  "app_id": "pi-hole-tnas",
+  "version": "1.0.1",
+  "architectures": ["x86_64", "aarch64"],
+  "image": "pihole/pihole:2026.11.0",
+  "packages": [
+    {"file": "pi-hole-tnas_1.0.1.tar.gz", "sha256": "1e198f0fc4df3ee29215aef581a2afbca1e3c99a2632e6d5c327ac13a13d4d0c"},
+    {"file": "pi-hole-tnas-arm64_1.0.1.tar.gz", "sha256": "fe63a76b2a92303e26ce7394b4bae1e8746b36b108bbbaf8ad47332d6ead08a9"}
+  ],
+  "package_assets": "prepared locally; binary release upload pending",
+  "runtime_recheck": "HTTP 200 on NAS 10.18.8.154:10018/admin/",
+  "terramaster_submission": "not performed"
+}
